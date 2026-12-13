@@ -192,8 +192,8 @@ users/{uid}                 → displayName, city, vehicleType, dietType, unit, 
 **1. Clone and install**
 
 ```bash
-git clone https://github.com/Subhashini-Anbalagan/EcoTrack-AI.git
-cd EcoTrack-AI
+git clone https://github.com/Subhashini-Anbalagan/carbon-tracker.git
+cd carbon-tracker
 npm install
 ```
 
